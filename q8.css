@@ -1,0 +1,10 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aliceblue;
+    background-image: url("nature.jpg");
+    background-size: 100px;
+    color: rgb(250, 83, 0);
+    position: fixed;
+    right: 0;
+}
